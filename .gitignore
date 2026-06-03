@@ -1,0 +1,10 @@
+.vs/
+x64/
+asjidddd.3bce8dce/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exe
+books.txt
