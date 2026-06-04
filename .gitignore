@@ -8,3 +8,12 @@ asjidddd.3bce8dce/
 *.ilk
 *.exe
 books.txt
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+*.pyc
+.uvicorn.pid
+.locust.pid
+*.egg-info/
